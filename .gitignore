@@ -1,0 +1,120 @@
+# ==========================================
+# Operating System Files
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon\r
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.lnk
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==========================================
+# Sensitive Data & Credentials (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p14
+*.p12
+id_rsa
+id_dsa
+.secret
+secrets.*
+config/jwt/
+
+# ==========================================
+# Common Packages, Dependencies & Build Output
+# ==========================================
+node_modules/
+bower_components/
+jspm_packages/
+.pnp/
+.pnp.js
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+pyvenv.cfg
+.Python
+*.pyc
+__pycache__/
+
+# Compiled output & libraries
+bin/
+obj/
+dist/
+build/
+out/
+target/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ==========================================
+# IDEs, Editors & Tools
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.history/
+
+# IntelliJ / WebStorm / PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Other editors
+*.swp
+*.swo
+*~
+.project
+.classpath
+.factorypath
+.settings/
+
+# ==========================================
+# Logs, Diagnostics & Caches
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.eslintcache
+.stylelintcache
+.prettiercache
+.turbo/
+.cache/
+.sass-cache/
