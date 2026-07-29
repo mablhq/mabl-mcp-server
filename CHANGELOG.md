@@ -7,6 +7,12 @@ internal implementation; tool capabilities are reflected in
 [docs/TOOLS.md](docs/TOOLS.md) and the
 [mabl help center](https://help.mabl.com/hc/en-us/articles/47047431915284).
 
+## 1.0.3
+
+- Published this repository as a Gemini CLI extension
+  (`gemini-extension.json` + `GEMINI.md`), installable with
+  `gemini extensions install https://github.com/mablhq/mabl-mcp-server`.
+
 ## 1.0.2
 
 - Added public documentation: README with connection instructions, tool

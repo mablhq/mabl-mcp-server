@@ -49,6 +49,18 @@ clients that require SSE). A few common clients:
 claude mcp add --transport http mabl https://mcp.mabl.com/mcp
 ```
 
+### Gemini CLI
+
+This repository doubles as a [Gemini CLI extension](https://geminicli.com/docs/extensions),
+so it installs in one command — no JSON to edit:
+
+```bash
+gemini extensions install https://github.com/mablhq/mabl-mcp-server
+```
+
+The extension configures the endpoint and ships a `GEMINI.md` with guidance on
+using the mabl tools. Verify it with `gemini extensions list`.
+
 ### Cursor / VS Code / other JSON-configured clients
 
 Add an HTTP MCP server entry pointing at the endpoint:

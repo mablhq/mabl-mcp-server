@@ -1,0 +1,12 @@
+{
+  "name": "mabl",
+  "version": "1.0.3",
+  "description": "Run mabl tests, analyze test failures, and query results across your mabl workspaces.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "mabl": {
+      "httpUrl": "https://mcp.mabl.com/mcp",
+      "timeout": 120000
+    }
+  }
+}
