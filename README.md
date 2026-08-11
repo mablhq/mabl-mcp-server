@@ -49,6 +49,12 @@ clients that require SSE). A few common clients:
 claude mcp add --transport http mabl https://mcp.mabl.com/mcp
 ```
 
+### Codex CLI
+
+```bash
+codex mcp add mabl --url https://mcp.mabl.com/mcp
+```
+
 ### Gemini CLI
 
 This repository doubles as a [Gemini CLI extension](https://geminicli.com/docs/extensions),
