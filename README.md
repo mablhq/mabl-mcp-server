@@ -1,100 +1,30 @@
 # mabl MCP server
 
-The mabl [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server
-lets AI assistants and agents work directly with your mabl tests — run tests,
-analyze failures, create tests in the cloud, and query results across your
-workspaces.
+> [!IMPORTANT]
+> This repository is deprecated. The mabl MCP server's documentation has moved
+> to [mablhq/mabl-for-agents](https://github.com/mablhq/mabl-for-agents), where
+> it ships with mabl's agent skills as one plugin for Claude Code, Cursor,
+> GitHub Copilot, Codex, Gemini CLI and other coding agents.
 
-This repository hosts the **public documentation and registry listing** for the
-hosted mabl MCP server. The server is operated by mabl as a managed remote
-service — there is nothing to install or self-host.
+The hosted server doesn't change. It's still at `https://mcp.mabl.com/mcp`, and
+clients you've already connected keep working.
 
-- **Registry listing:** [`com.mabl/mcp`](https://registry.modelcontextprotocol.io) on the official MCP Registry
-- **Tool reference (always current):** <https://help.mabl.com/hc/en-us/articles/47047431915284>
-- **About mabl:** <https://www.mabl.com>
+- [Connect a client](https://github.com/mablhq/mabl-for-agents#install)
+- [Authentication](https://github.com/mablhq/mabl-for-agents/blob/main/docs/authentication.md)
+- [Tools](https://github.com/mablhq/mabl-for-agents/blob/main/docs/TOOLS.md)
 
-## Endpoints
+## If you installed the Gemini CLI extension from here
 
-The server is hosted at `mcp.mabl.com` and supports two transports:
-
-| Transport                     | URL                        |
-| ----------------------------- | -------------------------- |
-| Streamable HTTP (recommended) | `https://mcp.mabl.com/mcp` |
-| Server-Sent Events (SSE)      | `https://mcp.mabl.com/sse` |
-
-## Requirements
-
-- A [mabl](https://www.mabl.com) account — you sign in with your existing mabl
-  credentials.
-- The AI-powered tools (failure analysis, results-analysis chat, cloud test
-  generation) require the corresponding mabl AI entitlements on your workspace.
-
-## Authentication
-
-The server uses standard MCP OAuth. The first time your client connects it opens
-a browser to sign in with your mabl identity and authorize access; after that
-your client caches the token and reconnects automatically — there are no API
-keys to copy or manage. See [docs/authentication.md](docs/authentication.md) for
-the full flow.
-
-## Connect a client
-
-Point any MCP-capable client at the Streamable HTTP endpoint
-`https://mcp.mabl.com/mcp` (or the SSE endpoint `https://mcp.mabl.com/sse` for
-clients that require SSE). A few common clients:
-
-### Claude Code
+It keeps working, but it won't be updated again. The extension in
+mabl-for-agents replaces it and adds mabl's skills. Both are named `mabl`, so
+uninstall this one first:
 
 ```bash
-claude mcp add --transport http mabl https://mcp.mabl.com/mcp
+gemini extensions uninstall mabl
+gemini extensions install https://github.com/mablhq/mabl-for-agents
 ```
 
-### Codex CLI
-
-```bash
-codex mcp add mabl --url https://mcp.mabl.com/mcp
-```
-
-### Gemini CLI
-
-This repository doubles as a [Gemini CLI extension](https://geminicli.com/docs/extensions),
-so it installs in one command — no JSON to edit:
-
-```bash
-gemini extensions install https://github.com/mablhq/mabl-mcp-server
-```
-
-The extension configures the endpoint and ships a `GEMINI.md` with guidance on
-using the mabl tools. Verify it with `gemini extensions list`.
-
-### Cursor / VS Code / other JSON-configured clients
-
-Add an HTTP MCP server entry pointing at the endpoint:
-
-```json
-{
-  "mcpServers": {
-    "mabl": {
-      "type": "http",
-      "url": "https://mcp.mabl.com/mcp"
-    }
-  }
-}
-```
-
-### Claude Desktop
-
-Add a custom connector with the URL `https://mcp.mabl.com/mcp`.
-
-On first use, the client will prompt you to sign in to mabl in your browser.
-
-## Available tools
-
-The canonical, always-current tool reference is the
-[mabl help center article](https://help.mabl.com/hc/en-us/articles/47047431915284),
-regenerated from the live server on every release. [docs/TOOLS.md](docs/TOOLS.md)
-summarizes the high-level tool areas and links to it. You can also call
-`tools/list` from any connected client to see exactly what the server exposes.
+Then run `gemini` and authenticate with `/mcp auth mabl`.
 
 ## Support
 

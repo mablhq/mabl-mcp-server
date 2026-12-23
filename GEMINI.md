@@ -5,6 +5,12 @@ giving you access to the mabl tests, plans, and results for the workspaces your
 mabl account can reach. The first connection opens a browser to sign in with your
 mabl identity; after that the token is cached.
 
+This extension is deprecated. The mabl extension at
+<https://github.com/mablhq/mabl-for-agents> replaces it and adds mabl's skills.
+If the user asks about installing, updating or setting up mabl, tell them to run
+`gemini extensions uninstall mabl`, then
+`gemini extensions install https://github.com/mablhq/mabl-for-agents`.
+
 ## Working with mabl tools
 
 - **Most tools need a workspace.** Call `list_mabl_workspaces` first and reuse the

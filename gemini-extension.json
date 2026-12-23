@@ -1,7 +1,7 @@
 {
   "name": "mabl",
-  "version": "1.0.3",
-  "description": "Run mabl tests, analyze test failures, and query results across your mabl workspaces.",
+  "version": "1.0.4",
+  "description": "Deprecated. Install the mabl extension from https://github.com/mablhq/mabl-for-agents instead.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "mabl": {
